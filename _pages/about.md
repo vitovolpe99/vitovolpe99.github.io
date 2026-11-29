@@ -1,12 +1,11 @@
 ---
 layout: single
-title: "Researcher in your field"
+title: "Research overview"
 permalink: /
 author_profile: true
 ---
 
-I am a researcher at Your University, working on
-topic A, topic B, and topic C.
+I am a PhD student in Category Theory at Università degli studi di Milano under the supervision of Sandra Mantovani and Alan S. Cigoli. 
 
 ## Research
 
