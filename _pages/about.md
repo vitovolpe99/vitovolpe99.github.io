@@ -17,4 +17,4 @@ Categorical algebra, Categorical Galois Theory, Homological algebra and Commutat
 
 You can reach me at [vito.volpe@unimi.it](mailto:vito.volpe@unimi.it).
 
-[/[Download my CV](/files/cv.pdf)/]
+
