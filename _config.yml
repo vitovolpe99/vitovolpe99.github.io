@@ -23,10 +23,10 @@ repository               : "vitovolpe99/vitovolpe99.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Vito Volpe"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : ""
   location         : "Milano, Italy"
   employer         : "Università degli studi di Milano"
   uri              : # URL
