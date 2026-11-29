@@ -1,23 +1,20 @@
 ---
 layout: single
-title: "Research overview"
+title: "Hi!"
 permalink: /
 author_profile: true
 ---
 
 I am a PhD student in Category Theory at Università degli studi di Milano under the supervision of Sandra Mantovani and Alan S. Cigoli. 
 
-## Research
+## Research Interests
 
-My work focuses on the following questions:
-describe your research here in a few sentences.
+Categorical algebra, Categorical Galois Theory, Homological algebra and Commutative Algebra.
 
-## Current activities
 
-I am currently working on a project about...
 
 ## Contact
 
-You can reach me at [you@example.com](mailto:you@example.com).
+You can reach me at [vito.volpe@unimi.it](mailto:vito.volpe@unimi.it).
 
-[Download my CV](/files/cv.pdf)
+#[Download my CV](/files/cv.pdf)
